@@ -1,0 +1,9 @@
+[project]
+name = "jagadish-ai-launch-ip-ownership-lab"
+version = "0.1.0"
+description = "Fictional offline checks for authorship evidence, output ownership, infringement flags and code licences"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
